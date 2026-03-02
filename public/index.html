@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huella Activa</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>🐾 Huella Activa</h1>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Ubicación</h3>
+    <p>Latitud: <span id="lat">--</span></p>
+    <p>Longitud: <span id="lng">--</span></p>
+  </div>
+
+  <div class="card">
+    <h3>Movimiento</h3>
+    <p id="movimiento">--</p>
+  </div>
+
+  <div class="card">
+  <h3>Estado</h3>
+
+  <div id="led" class="led"></div>
+
+  <div id="alerta" class="estado-grande seguro">
+    Esperando datos...
+  </div>
+
+  <div class="contador">
+    Alertas detectadas: <span id="contadorAlertas">0</span>
+  </div>
+</div>
+
+  <div id="map"></div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
